@@ -45,3 +45,6 @@ python sll_student.py
 - Posisi untuk insert: 1 sampai count+1 (1-based indexing)
 - Posisi untuk delete: 1 sampai count (1-based indexing)
 - Delete first occurrence mencari berdasarkan NIM dan menghapus kemunculan pertama
+
+LINK VIDIO
+https://drive.google.com/drive/folders/1Zwr8HJVFkrCPLaxRmlgfZ1SIECnUCu9x?usp=sharing
