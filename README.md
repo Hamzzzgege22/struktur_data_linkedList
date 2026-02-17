@@ -4,8 +4,8 @@ Program untuk mengelola data mahasiswa (NIM dan Nama) menggunakan struktur data 
 
 ## File-File
 
-- `StudentApp.java` - File utama yang berisi semua class (Node, SinglyLinkedList, dan StudentApp)
-- `sll_student.py` - Versi Python
+- `linked_list.java` - File utama yang berisi semua class (Node, SinglyLinkedList, dan StudentApp)
+- `linked_list.py` - Versi Python
 
 ## Cara Menjalankan
 
@@ -48,3 +48,4 @@ python sll_student.py
 
 LINK VIDIO
 https://drive.google.com/drive/folders/1Zwr8HJVFkrCPLaxRmlgfZ1SIECnUCu9x?usp=sharing
+
